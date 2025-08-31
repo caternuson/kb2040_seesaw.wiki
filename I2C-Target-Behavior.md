@@ -47,6 +47,8 @@ sample target stop callback
 >>> i2c.readfrom_into(73, buf)
 >>> buf
 bytearray(b'BBB')
+>>> [hex(b) for b in buf]
+['0x42', '0x42', '0x42']
 >>> 
 ```
 serial output:
@@ -60,3 +62,4 @@ sample target read processed: 0x42
 sample target stop callback
 ```
 why is `read_request` being called multiple times?
+also, all returned values are `0x42` (aka `B`)?
